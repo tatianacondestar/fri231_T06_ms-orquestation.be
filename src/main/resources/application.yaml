@@ -1,0 +1,4 @@
+spring:
+  data:
+    mongodb:
+      uri: mongodb://admin:123456@mongo:27017/msusersdb?authSource=admin
